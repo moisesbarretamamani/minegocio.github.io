@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Catálogo de Productos | CaseMasters</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">CaseMasters</a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="servicios.html" class="active">Servicios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            
+            <a href="#carrito-section" class="nav-cart">
+                <i class="fas fa-shopping-cart"></i>
+                <span>Carrito</span>
+            </a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-header">
+            <h1>Nuestro Catálogo </h1>
+            <p>Explora todas las opciones que tenemos.</p>
+        </section>
+
+        <section id="productos-container" class="catalog-grid">
+            
+            <div class="card-producto">
+                <h3>Gabinete ANTEC C5 BLACK ARGB | ATX, 7F</h3>
+                <img src="img/gabinete 4.PNG" alt="Gabinete ANTEC C5 BLACK ARGB">
+                <p class="precio">Bs. 1,450</p>
+                <button class="btn-agregar" 
+                        data-id="1" 
+                        data-nombre="Gabinete ANTEC C5 BLACK ARGB" 
+                        data-precio="1450">
+                    Añadir al Carrito <i class="fas fa-shopping-cart"></i>
+                </button>
+            </div>
+
+            <div class="card-producto">
+                <h3>Gabinete ANTEC CX200M RGB ELITE WHITE | M-ATX, 5F</h3>
+                <img src="img/gabinete1.PNG" alt="Gabinete ANTEC CX200M WHITE">
+                <p class="precio">Bs. 580</p>
+                <button class="btn-agregar" 
+                        data-id="2" 
+                        data-nombre="Gabinete ANTEC CX200M RGB ELITE WHITE" 
+                        data-precio="580">
+                    Añadir al Carrito <i class="fas fa-shopping-cart"></i>
+                </button>
+            </div>
+
+            <div class="card-producto">
+                <h3>Gabinete ANTEC CX200M RGB ELITE | M-ATX, 5F</h3>
+                <img src="img/gabinete2.PNG" alt="Gabinete ANTEC CX200M ELITE">
+                <p class="precio">Bs. 520</p>
+                <button class="btn-agregar" 
+                        data-id="3" 
+                        data-nombre="Gabinete ANTEC CX200M RGB ELITE" 
+                        data-precio="520">
+                    Añadir al Carrito <i class="fas fa-shopping-cart"></i>
+                </button>
+            </div>
+
+            <div class="card-producto">
+                <h3>Gabinete ANTEC CX200M BASIC | M-ATX, 0F</h3>
+                <img src="img/gabinete3.PNG" alt="Gabinete ANTEC CX200M BASIC">
+                <p class="precio">Bs. 480</p>
+                <button class="btn-agregar" 
+                        data-id="4" 
+                        data-nombre="Gabinete ANTEC CX200M BASIC" 
+                        data-precio="480">
+                    Añadir al Carrito <i class="fas fa-shopping-cart"></i>
+                </button>
+            </div>
+
+
+            <div class="card-producto">
+                <h3>Gabinete ANTEC AX83 RGB EXTREME | E-ATX, 6F</h3>
+                <img src="img/gabinete5.PNG" alt="Gabinete ANTEC AX83 RGB EXTREME">
+                <p class="precio">Bs. 720</p>
+                <button class="btn-agregar" 
+                        data-id="5" 
+                        data-nombre="Gabinete ANTEC AX83 RGB EXTREME" 
+                        data-precio="720">
+                    Añadir al Carrito <i class="fas fa-shopping-cart"></i>
+                </button>
+            </div>
+
+            <div class="card-producto">
+                <h3>Gabinete ANTEC AX20 ELITE | ATX, 4F</h3>
+                <img src="img/gabinete6.PNG" alt="Gabinete ANTEC AX20 ELITE">
+                <p class="precio">Bs. 490</p>
+                <button class="btn-agregar" 
+                        data-id="6" 
+                        data-nombre="Gabinete ANTEC AX20 ELITE" 
+                        data-precio="490">
+                    Añadir al Carrito <i class="fas fa-shopping-cart"></i>
+                </button>
+            </div>
+
+            <div class="card-producto">
+                <h3>Gabinete ABKONCORE L800 V1 | ATX, 1F</h3>
+                <img src="img/gabinete7.PNG" alt="Gabinete ABKONCORE L800 V1">
+                <p class="precio">Bs. 390</p>
+                <button class="btn-agregar" 
+                        data-id="7" 
+                        data-nombre="Gabinete ABKONCORE L800 V1" 
+                        data-precio="390">
+                    Añadir al Carrito <i class="fas fa-shopping-cart"></i>
+                </button>
+            </div>
+
+            <div class="card-producto">
+                <h3>Gabinete DEEPCOOL CC560 WH V2 | ATX, 4F</h3>
+                <img src="img/gabinete8.PNG" alt="Gabinete DEEPCOOL CC560 WH V2">
+                <p class="precio">Bs. 860</p>
+                <button class="btn-agregar" 
+                        data-id="8" 
+                        data-nombre="Gabinete DEEPCOOL CC560 WH V2" 
+                        data-precio="860">
+                    Añadir al Carrito <i class="fas fa-shopping-cart"></i>
+                </button>
+            </div>
+
+        </section> 
+
+        
+        <section id="carrito-section" class="shopping-cart">
+            
+            <h2><i class="fas fa-shopping-cart"></i> Mi Carrito de Compras</h2>
+            
+            <div id="carrito-container">
+                <p>Tu carrito está vacío. ¡Añade productos desde el catálogo!</p>
+            </div>
+
+            <div class="carrito-total">
+                <p>Total: Bs. <span id="carrito-total">0.00</span></p>
+            </div>
+
+    
+            <button id="btn-vaciar" class="button-vaciar">
+                <i class="fas fa-trash"></i> Vaciar Carrito
+            </button>
+            
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <!-- ... (contenido del footer) ... -->
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CaseMasters. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
